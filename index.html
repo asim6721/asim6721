@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirazi Store - Luxe Watches</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Shirazi Store</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Luxe</a></li>
+                    <li><a href="#">All Watches</a></li>
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Smart</a></li>
+                    <li><a href="#">Brands</a></li>
+                    <li><a href="#">Stores</a></li>
+                    <li><a href="#">Offers</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search entire store here...">
+                    <button onclick="searchProducts()">Search</button>
+                </div>
+                <a href="#" class="my-account">My Account</a>
+                <a href="#" class="my-cart" onclick="toggleCart()">My Cart</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="intro">
+                <h2>Brands</h2>
+                <p>Home Watches</p>
+            </section>
+
+            <div class="main-content">
+                <div class="products-section">
+                    <div class="products-header">
+                        <h3>Watches</h3>
+                        <div class="items-count">Items 1-24 of 5699</div>
+                        <select id="sortSelect" onchange="sortProducts()">
+                            <option>Sort By</option>
+                            <option>Bestsellers</option>
+                        </select>
+                    </div>
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Products will be inserted here by JS -->
+                    </div>
+                </div>
+
+                <aside class="filters">
+                    <h4>Filters</h4>
+                    <div class="filter-group">
+                        <h5>Brands</h5>
+                        <label><input type="checkbox" value="movado"> Movado</label>
+                        <label><input type="checkbox" value="versace"> Versace</label>
+                        <label><input type="checkbox" value="cerruti"> Cerruti 1881</label>
+                        <!-- Add more from mockup -->
+                    </div>
+                    <div class="filter-group">
+                        <h5>Gender</h5>
+                        <label><input type="radio" name="gender" value="men"> Men</label>
+                        <label><input type="radio" name="gender" value="women"> Women</label>
+                        <label><input type="radio" name="gender" value="unisex"> Unisex</label>
+                    </div>
+                    <!-- Price slider, Discount, etc. placeholders -->
+                    <button onclick="applyFilters()">Apply Filters</button>
+                </aside>
+            </div>
+
+            <section class="promo">
+                <h2>BUY BRANDED WATCHES FOR MEN AND WOMEN AT SHIRAZI STORE: INDIA'S LARGEST WATCH STORE</h2>
+                <p>If you think watches are only for checking the time, think again! Watches have always been a symbol of style and luxury, and recently they have transcended to become an important piece of fashion. No matter what you wear, suits, tux, a beautiful gown or even your wedding ensemble, no look is complete without a watch. Shirazi Store, India's largest watch store, brings you an exclusive collection of the best international and Indian brands. From the finest men's and Women's Branded Watches to unique collections that set you apart, we bring you coveted selections from around the world. At Shirazi Store, you can avail the best price Watches For Men and women at premium quality.</p>
+                <p>VERSATILE COLLECTIONS FOR EVERY WATCH ENTHUSIAST Whether you are looking for Analog Watches or Digital Watches, mineral or sapphire glass case, leather, silicon, ceramic or mesh straps, Shirazi Store has it all. We also have choices when it comes to wristwatch dials like round, rectangular, square, oval or even asymmetric. You can also choose from a variety of strap colours: traditional colours like brown and black; pastel shades like blue, pink and green; shiny metallic colours in gold, bronze, and silver. You can also find options like embellished watches or stone-studded ones for women. You can also buy from a selection of chronograph wristwatches, smartwatches, and even fitness bands from some of the best global brands.</p>
+                <p>Shopping at Shirazi Store means you have great quality men's watches and women's with unbelievable price options that fit every budget. STYLISH WATCHES FOR EVERY NEED: EXPLORE SHIRAZI STORE'S RANGE OF EXCLUSIVE TIMEPIECES Shirazi Store- The Watch Store is about celebrating these timeless pieces' beauty and grandeur. We have every kind of watch you can dream of, from Digital Watches, Analog Watches, and chronograph watches to Sports Watches, luxury watches, and Premium Watches. Our brand also houses some of the most popular international watch brands. Explore Shirazi Store's collection of branded luxury timepieces and buy watches online.</p>
+                <p>POPULAR SEARCHES: Watches For Men | Watches For Women | Smartwatches | Smartwatches For Women | Smartwatches For Men | Watch Brands | Branded Watches For Men | Branded Watches For Women | Wrist Watches | Wrist Watches For Men | Wrist Watches For Women POPULAR BRANDS: Balmain Watches | Ernest Borel Watches | Frederique Constant Watches | Luminox Watches | Milus Watches | Movado Watches | Swarovski Watches | Tissot Watches | Versace Watches | Victorinox Watches | Xylys Watches | Tommy Hilfiger Watches | Seiko Watches | Casio Watches | Michael Kors Watches | Emporio Armani Watches | Armani Exchange Watches | Citizen Watches | G Shock Watches | Sevenfriday Watches | Anne Klein Watches For Women | Hugo Boss Watches | Just Cavalli Watches | Skagen Watches | Nebula Watches | Fossil Watches | Fitbit Smartwatches | Fossil Smartwatches | Garmin | Titan Smartwatches | Amazfit Watches</p>
+            </section>
+
+            <section class="price-list">
+                <h3>Collection Price List</h3>
+                <ul>
+                    <li>Casio Unisex Vintage Rectangular Rose Gold Watches-D128	Rs. 5995</li>
+                    <li>Fossil Women Virginia Round Mother of Pearl Watches-ES3716	Rs. 13495</li>
+                    <li>Calvin klein Men Sport multi-function Round Black Watches-25200210	Rs. 16800</li>
+                    <li>G-Shock Men G-Shock Round Green Watches-G1160	Rs. 16995</li>
+                    <li>Fitbit Unisex Sense 2 Square Black Smart Watches-FB521BKGB	Rs. 24999</li>
+                    <li>Cerruti Men Fw23 Square Black Watches-CECIWGN0019503	Rs. 32500</li>
+                    <li>Citizen Men Automatic Round Blue Watches-NJ0151-88M	Rs. 38900</li>
+                    <li>Swarovski Women Crystalline Aura watch Round White Watches-5519459	Rs. 40000</li>
+                    <li>Tissot Men T-Classic Round Blue Watches-T1374101104100	Rs. 41000</li>
+                    <li>Balmain Men Gent Round Brown Watches-B41083152	Rs. 55000</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-cols">
+                <div class="know-section">
+                    <h4>Know Shirazi Store</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">About Titan Company Limited</a></li>
+                        <li><a href="#">Corporate Gifting</a></li>
+                        <li><a href="#">Terms &amp; Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="support-section">
+                    <p>For online purchased orders queries/support: shirazisupport@store.co.in</p>
+                    <p>For Complaints: +91 9795395683</p>
+                    <p>Chat Time: Our customer Success team is available from Monday to Saturday from 09:00 to 17:30</p>
+                    <p>For Complaints: customercare@store.co.in</p>
+                </div>
+                <div class="social">
+                    <a href="#">Blog</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+            <div class="stores-list">
+                <p>Shirazi Store locations: Mumbai (Bandra, Oberoi Mall...), Dehradun, Lucknow... (full list abbreviated for brevity).</p>
+            </div>
+            <p>&amp;copy; 2025 Shirazi Store - The Watch Store. All Rights Reserved. Titan Company Limited.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
